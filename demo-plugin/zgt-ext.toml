@@ -1,0 +1,7 @@
+ais = "1.0"
+
+[provider]
+id = "zagent-demo"
+version = "1.0.0"
+name = "控制台测试插件"
+description = "验证控制台添加/下架插件后桌面端发现页的可见性"
